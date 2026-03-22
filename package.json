@@ -1,0 +1,14 @@
+{
+  "name": "chatbuddy-pro",
+  "version": "1.0.0",
+  "description": "Modern AI Chatbot Web App",
+  "scripts": {
+    "postinstall": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\""
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

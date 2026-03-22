@@ -1,0 +1,30 @@
+﻿node : file:///C:/Users/kolap/OneDrive/Chatb
+uddy%20pro/server/agent/brain.js:1
+At line:1 char:1
++ node index.js 2>&1 | Out-File -Encoding 
+utf8 out.txt
++ ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: 
+    (file:///C:/User...gent/brain.js:1:Str  
+  ing) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommand 
+   Error
+ 
+import { GoogleGenerativeAI, Schema, Type } 
+from '@google/generative-ai';
+                             ^^^^^^
+SyntaxError: The requested module 
+'@google/generative-ai' does not provide an 
+export named 'Schema'
+    at ModuleJob._instantiate (node:internal
+/modules/esm/module_job:180:21)
+    at async ModuleJob.run 
+(node:internal/modules/esm/module_job:263:5)
+    at async 
+onImport.tracePromise.__proto__ 
+(node:internal/modules/esm/loader:547:26)
+    at async 
+asyncRunEntryPointWithESMLoader 
+(node:internal/modules/run_main:116:5)
+
+Node.js v22.12.0
